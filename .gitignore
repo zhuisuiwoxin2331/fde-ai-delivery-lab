@@ -1,0 +1,11 @@
+key.txt
+__pycache__/
+*.pyc
+.idea/
+outputs/day1_*.json
+outputs/day2_*.json
+outputs/day3_*.json
+outputs/day4_*.json
+outputs/day5_eval_deepseek_*.json
+outputs/day5_eval_正常_deepseek_1796709758.json
+outputs/day5_eval_裸prompt_deepseek_1796708623.json
